@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.Pl", "Ikea.Pl\Ikea.Pl.csproj", "{2BAA91D9-7D63-4844-913F-39E7BFD6F60B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.Bll", "Ikea.Bll\Ikea.Bll.csproj", "{1EEA872B-77D2-4DA3-9AB3-68073F0AB235}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.Dal", "Ikea.Dal\Ikea.Dal.csproj", "{112EB6C7-A66C-4FDE-B556-9DC7289E9F85}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BAA91D9-7D63-4844-913F-39E7BFD6F60B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BAA91D9-7D63-4844-913F-39E7BFD6F60B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BAA91D9-7D63-4844-913F-39E7BFD6F60B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BAA91D9-7D63-4844-913F-39E7BFD6F60B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EEA872B-77D2-4DA3-9AB3-68073F0AB235}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EEA872B-77D2-4DA3-9AB3-68073F0AB235}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EEA872B-77D2-4DA3-9AB3-68073F0AB235}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EEA872B-77D2-4DA3-9AB3-68073F0AB235}.Release|Any CPU.Build.0 = Release|Any CPU
+		{112EB6C7-A66C-4FDE-B556-9DC7289E9F85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{112EB6C7-A66C-4FDE-B556-9DC7289E9F85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{112EB6C7-A66C-4FDE-B556-9DC7289E9F85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{112EB6C7-A66C-4FDE-B556-9DC7289E9F85}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1C7409DD-5206-4FBA-9365-AD83ECAD61B1}
+	EndGlobalSection
+EndGlobal
